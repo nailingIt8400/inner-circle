@@ -63,19 +63,25 @@ export default function SoapTiles({ scrollProgress }: { scrollProgress: number }
             key={tile.label}
             onMouseEnter={() => isDesktop && setHovered(i)}
             onMouseLeave={() => setHovered(null)}
-            className="group relative h-[52px] sm:h-[72px] md:h-[138px] text-black bg-white rounded-xl sm:rounded-2xl md:rounded-[34px] flex items-center justify-center px-4 sm:px-8 md:px-14 w-full md:w-auto md:self-start cursor-pointer origin-left transition-all duration-[400ms] ease-[cubic-bezier(0.16,1,0.3,1)] whitespace-nowrap"
+            className="w-full md:w-auto md:self-start cursor-pointer"
             style={{
-              transform: `translateX(${translateX}px) translateY(${hoverY}px) scale(${scale})`,
+              transform: `translateX(${translateX}px)`,
               opacity,
               filter: blur > 0.01 ? `blur(${blur}px)` : "none",
+              willChange: "transform, opacity, filter",
             }}
           >
-            <span
-              className="font-michroma font-medium text-[11px] sm:text-[14px] md:text-[23px] leading-[16px] sm:leading-[22px] md:leading-[34px] tracking-tight"
-              style={{ letterSpacing: "-0.03em" }}
+            <div
+              className="group relative h-[52px] sm:h-[72px] md:h-[138px] text-black bg-white rounded-xl sm:rounded-2xl md:rounded-[34px] flex items-center justify-center px-4 sm:px-8 md:px-14 w-full whitespace-nowrap origin-left transition-transform duration-[400ms] ease-[cubic-bezier(0.16,1,0.3,1)]"
+              style={{ transform: `translateY(${hoverY}px) scale(${scale})` }}
             >
-              {tile.label}
-            </span>
+              <span
+                className="font-michroma font-medium text-[11px] sm:text-[14px] md:text-[23px] leading-[16px] sm:leading-[22px] md:leading-[34px] tracking-tight"
+                style={{ letterSpacing: "-0.03em" }}
+              >
+                {tile.label}
+              </span>
+            </div>
           </div>
         );
       })}

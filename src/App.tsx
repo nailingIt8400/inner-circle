@@ -172,33 +172,38 @@ export default function App() {
           <div className="absolute bottom-8 sm:bottom-12 md:bottom-16 left-0 w-full sm:w-[65%] md:w-[60%] pl-6 sm:pl-12 md:pl-20 pr-6 sm:pr-12 md:pr-16 z-50 pointer-events-auto">
             <div className="w-full border-t border-white/[0.08] pt-6">
               <Marquee gap="80px" speed={25} fade>
-                <GoogleWordmark size={100} />
-                <GithubWordmark size={100} />
+                <GoogleWordmark key="google" size={100} />
+                <GithubWordmark key="github" size={100} />
                 <img
+                  key="voiceflow"
                   src="https://raw.githubusercontent.com/dsMagnatov/Acreage-landing-assets/refs/heads/main/voiceflow-logo-svg-150px.svg"
                   alt="Voiceflow"
                   className="h-6 w-auto object-contain brightness-0 invert opacity-80 hover:opacity-100 transition-opacity"
                   referrerPolicy="no-referrer"
                 />
                 <img
+                  key="zendesk"
                   src="https://raw.githubusercontent.com/dsMagnatov/Acreage-landing-assets/refs/heads/main/zendesk-logo-svg-150px.svg"
                   alt="Zendesk"
                   className="h-6 w-auto object-contain brightness-0 invert opacity-80 hover:opacity-100 transition-opacity"
                   referrerPolicy="no-referrer"
                 />
                 <img
+                  key="pendo"
                   src="https://raw.githubusercontent.com/dsMagnatov/Acreage-landing-assets/refs/heads/main/pendo-logo-svg-150px.svg"
                   alt="Pendo"
                   className="h-6 w-auto object-contain brightness-0 invert opacity-80 hover:opacity-100 transition-opacity"
                   referrerPolicy="no-referrer"
                 />
                 <img
+                  key="glide"
                   src="https://raw.githubusercontent.com/dsMagnatov/Acreage-landing-assets/refs/heads/main/glide-logo-svg-150px.svg"
                   alt="Glide"
                   className="h-6 w-auto object-contain brightness-0 invert opacity-80 hover:opacity-100 transition-opacity"
                   referrerPolicy="no-referrer"
                 />
                 <img
+                  key="canva"
                   src="https://raw.githubusercontent.com/dsMagnatov/Acreage-landing-assets/refs/heads/main/canva-logo-svg-150px.svg"
                   alt="Canva"
                   className="h-6 w-auto object-contain brightness-0 invert opacity-80 hover:opacity-100 transition-opacity"
